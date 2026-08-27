@@ -1,0 +1,6 @@
+{
+  "name": "BEFORENSICS",
+  "description": "AI-assisted digital forensics monitoring platform with real-time telemetry ingestion, rule-based anomaly detection, forensic value scoring, cryptographic chain-of-custody evidence preservation, and verification vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
